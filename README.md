@@ -4,6 +4,10 @@ This repository holds the official minutes and slides for FG-TIDA meetings, incl
 
 Each meeting has its own folder containing the minutes (`minutes.md`) and the accompanying slide deck (`.pptx`).
 
+## Dispatch Committee reports
+
+See the [dispatch reports](dispatch/README.md), indexed by meeting date.
+
 ## Interregnum Preparation Meetings
 
 Virtual meetings held between the launch of the Focus Group (9 July 2026) and the first in-person meeting (Paris, 30 Nov – 1 December 2026).
