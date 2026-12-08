@@ -12,7 +12,7 @@
 
 <table><thead><tr><th scope="col">Time</th><th scope="col">Location</th><th scope="col">Event</th></tr></thead><tbody>
 <tr id="day-2026-11-30"><th colspan="3">Monday, 30 November 2026</th></tr>
-<tr id="assignment-1"><td>09:00 - 09:30</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+<tr id="assignment-1"><td>09:00 - 09:30</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36078/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -34,7 +34,7 @@
 <p>1.4 Adoption of the agenda – FG-TIDA Co-Chairs</p>
 <p>Document: <a href="https://tida-datatracker.org/doc/agenda-fg-tida-first-meeting-2026-11-30/">Draft agenda of the ITU-T FG-TIDA 1st Meeting</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> FG-TIDA Co-Chairs</p>
-</details></td></tr><tr id="assignment-20"><td>09:30 - 10:00</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-20"><td>09:30 - 10:00</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36098/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -51,7 +51,7 @@
 <p>2.3 Current state of the Working Groups – FG-TIDA Co-Chairs</p>
 <p>2.4 Calendar – FG-TIDA Co-Chairs</p></div></div>
 <p><strong>Lead / Presenter:</strong> FG-TIDA Co-Chairs</p>
-</details></td></tr><tr id="assignment-39"><td>10:00 - 10:15</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-39"><td>10:00 - 10:15</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36117/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -65,7 +65,7 @@
 <div><div><p>3.1 Approval of the structure – FG-TIDA Co-Chairs</p>
 <p>3.2 Approval of the leadership – FG-TIDA Co-Chairs</p></div></div>
 <p><strong>Lead / Presenter:</strong> FG-TIDA Co-Chairs</p>
-</details></td></tr><tr id="assignment-40"><td>10:15 - 10:45</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-40"><td>10:15 - 10:45</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36118/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -78,7 +78,7 @@
 <details><summary>Session 4 – Aligning against frameworks and mental models <span>Approved</span></summary>
 <div><div><p>4.1 Aligning against frameworks and mental models – Sounil Yu, Ward Duchamps</p></div></div>
 <p><strong>Lead / Presenter:</strong> Sounil Yu, FG-TIDA Vice-Chair</p>
-</details></td></tr><tr id="assignment-51"><td>10:45 - 11:15</td><td><span><span>XI</span><span>Hall, ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-51"><td>10:45 - 11:15</td><td><span><span>Hall, ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36129/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -89,7 +89,7 @@
 <a href="https://tida-datatracker.org/session/36129/materials.tar" title="Download all session materials as TAR"><i></i><span>TAR</span></a>
 </div>
 <details><summary>Coffee break <span>Approved</span></summary>
-</details></td></tr><tr id="assignment-42"><td>11:15 - 11:45</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-42"><td>11:15 - 11:45</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36120/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -103,7 +103,7 @@
 <details><summary>Session 5 – New Work Items (NWI) <span>Approved</span></summary>
 <div><div><p>5.1 Dispatch: allocation of NWIs to existing WGs, results of the Dispatch Committee – Arnaud Taddei</p></div></div>
 <p><strong>Lead / Presenter:</strong> Dispatch Committee</p>
-</details></td></tr><tr id="assignment-25"><td>11:45 - 12:45</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-25"><td>11:45 - 12:45</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36103/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -138,7 +138,7 @@
 <a href="https://tida-datatracker.org/session/36082/materials.tar" title="Download all session materials as TAR"><i></i><span>TAR</span></a>
 </div>
 <details><summary>Lunch <span>Approved</span></summary>
-</details></td></tr><tr id="assignment-43"><td>14:00 - 14:45</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-43"><td>14:00 - 14:45</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36121/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -159,7 +159,7 @@
 <p>Document: <a href="https://tida-datatracker.org/doc/fg-tida-contribution-125/">FG-TIDA-WG2-012</a></p>
 <p>6.12 Discussion, conclusion and next steps – WG2 Co-Chairs and All (14:40–14:45)</p></div></div>
 <p><strong>Lead / Presenter:</strong> WG2 Co-Chairs</p>
-</details></td></tr><tr id="assignment-4"><td>14:45 - 16:15</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-4"><td>14:45 - 16:15</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36081/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -183,7 +183,7 @@
 <p>7.4 Use case analytics + Q&amp;A – WG0 Co-Chairs (15:25–15:45)</p>
 <p>7.7 Q&amp;A and wrap-up – All (16:05–16:15)</p></div></div>
 <p><strong>Lead / Presenter:</strong> WG0 Co-Chairs</p>
-</details></td></tr><tr id="assignment-44"><td>16:15 - 16:45</td><td><span><span>XI</span><span>Hall, ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-44"><td>16:15 - 16:45</td><td><span><span>Hall, ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36122/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -194,7 +194,7 @@
 <a href="https://tida-datatracker.org/session/36122/materials.tar" title="Download all session materials as TAR"><i></i><span>TAR</span></a>
 </div>
 <details><summary>Coffee break <span>Approved</span></summary>
-</details></td></tr><tr id="assignment-6"><td>16:45 - 17:15</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-6"><td>16:45 - 17:15</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36083/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -210,7 +210,7 @@
 <p>Document: <a href="https://tida-datatracker.org/doc/fg-tida-contribution-89/">Use case: human-in-the-loop approval of an agent action by a natural person (FG-TIDA-WG0-052)</a></p>
 <p>Document: <a href="https://tida-datatracker.org/doc/fg-tida-contribution-93/">Use case: graded trust and graded authority for an AI agent's dual-use cybersecurity capabilities (FG-TIDA-WG0-055)</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> WG0 Co-Chairs</p>
-</details></td></tr><tr id="assignment-50"><td>17:15 - 17:35</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-50"><td>17:15 - 17:35</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36128/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -234,7 +234,7 @@
 </div>
 <details><summary>Session 10 - Networking and dinner at UNESCO <span>Approved</span></summary>
 </details></td></tr><tr id="day-2026-12-01"><th colspan="3">Tuesday, 1 December 2026</th></tr>
-<tr id="assignment-11"><td>09:00 - 09:15</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+<tr id="assignment-11"><td>09:00 - 09:15</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36088/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -249,7 +249,7 @@
 <p>11.2 Address by ITU-T Study Group 17</p>
 <p>Arnaud TADDEI, Chair, ITU-T SG17</p></div></div>
 <p><strong>Lead / Presenter:</strong> FG-TIDA Co-Chairs</p>
-</details></td></tr><tr id="assignment-7"><td>09:15 - 10:15</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-7"><td>09:15 - 10:15</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36084/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -267,7 +267,7 @@
 <p>12.3 Attestation-Provenance Exchange – Hugo Bruna</p>
 <p>Document: <a href="https://tida-datatracker.org/doc/fg-tida-contribution-95/">FG-TIDA-WG1-007</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> WG1 Co-Chairs</p>
-</details></td></tr><tr id="assignment-45"><td>10:15 - 10:30</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-45"><td>10:15 - 10:30</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36123/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -282,7 +282,7 @@
 <div><div><p>13.1 New WGs to be created and changes to the existing WGs – Arnaud Taddei</p>
 <p>Document: <a href="https://github.com/FG-TIDA/meetings/blob/main/dispatch/2026-11-30-paris-dispatch-report-2-working-groups-v0.7.md">Dispatch Committee - Report 2: Working Groups to discuss (30 November - 1 December 2026), v0.7</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> Dispatch Committee</p>
-</details></td></tr><tr id="assignment-52"><td>10:30 - 11:00</td><td><span><span>XI</span><span>Hall, ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-52"><td>10:30 - 11:00</td><td><span><span>Hall, ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36130/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -293,7 +293,7 @@
 <a href="https://tida-datatracker.org/session/36130/materials.tar" title="Download all session materials as TAR"><i></i><span>TAR</span></a>
 </div>
 <details><summary>Coffee break <span>Approved</span></summary>
-</details></td></tr><tr id="assignment-27"><td>11:00 - 11:45</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-27"><td>11:00 - 11:45</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36105/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -308,7 +308,7 @@
 <p>14.2 Proposal of charter and decision by consensus – WG3 Co-Chairs</p>
 <p>Document: <a href="https://github.com/fg-tida-wg-3">FG-TIDA WG3 (Discovery) GitHub organisation</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> WG3 Co-Chairs</p>
-</details></td></tr><tr id="assignment-29"><td>11:45 - 12:15</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-29"><td>11:45 - 12:15</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36107/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -335,7 +335,7 @@
 <a href="https://tida-datatracker.org/session/36131/materials.tar" title="Download all session materials as TAR"><i></i><span>TAR</span></a>
 </div>
 <details><summary>Lunch <span>Approved</span></summary>
-</details></td></tr><tr id="assignment-17"><td>13:30 - 14:15</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-17"><td>13:30 - 14:15</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36094/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -356,7 +356,7 @@
 <p>Document: <a href="https://tida-datatracker.org/doc/fg-tida-contribution-73/">FG-TIDA-INCUBATION-011 (proposed charter)</a></p>
 <p>16.5 Proposal of a merged charter and decision by consensus – WG4 Co-Chairs</p></div></div>
 <p><strong>Lead / Presenter:</strong> WG4 Co-Chairs</p>
-</details></td></tr><tr id="assignment-34"><td>14:15 - 14:45</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-34"><td>14:15 - 14:45</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36112/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -371,7 +371,7 @@
 <p>Document: <a href="https://github.com/fg-tida-wg5">FG-TIDA WG5 GitHub organisation</a></p>
 <p>17.2 Proposal of charter and decision by consensus – WG5 Co-Chairs</p></div></div>
 <p><strong>Lead / Presenter:</strong> WG5 Co-Chairs</p>
-</details></td></tr><tr id="assignment-31"><td>14:45 - 15:15</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-31"><td>14:45 - 15:15</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36109/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -388,7 +388,7 @@
 <p>18.4 Proposal of charter and decision by consensus – WG7 Co-Chairs</p>
 <p>Document: <a href="https://github.com/fg-tida-wg7/WG7-COP-charter">WG7 (Child Online Protection) draft charter (GitHub)</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> WG7 Co-Chairs</p>
-</details></td></tr><tr id="assignment-28"><td>15:15 - 16:00</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-28"><td>15:15 - 16:00</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36106/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -405,7 +405,7 @@
 <p>19.3 Proposal of charter and decision by consensus – WG8 Co-Chairs</p>
 <p>Document: <a href="https://tida-datatracker.org/doc/fg-tida-contribution-58/">FG-TIDA-INCUBATION-005 – Proposed WG charter: Agentic AI Trust Control Plane (ATCP)</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> WG8 Co-Chairs</p>
-</details></td></tr><tr id="assignment-48"><td>16:00 - 16:30</td><td><span><span>XI</span><span>Hall, ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-48"><td>16:00 - 16:30</td><td><span><span>Hall, ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36126/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -416,7 +416,7 @@
 <a href="https://tida-datatracker.org/session/36126/materials.tar" title="Download all session materials as TAR"><i></i><span>TAR</span></a>
 </div>
 <details><summary>Coffee break <span>Approved</span></summary>
-</details></td></tr><tr id="assignment-54"><td>16:30 - 17:10</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-54"><td>16:30 - 17:10</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36132/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -436,7 +436,7 @@
 <p>20.4 [Use Case] When the controls work but the system fails – Iván Abril Palma, Tegrity.AI (17:00–17:10)</p>
 <p>Document: <a href="https://tida-datatracker.org/doc/fg-tida-use-cases-use-case-when-the-controls-work-but-the-system-fails-six-failure-scenarios-and-three-implementation-walkthroughs-77/">FG-TIDA-WG0-027</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> WG0 Co-Chairs</p>
-</details></td></tr><tr id="assignment-22"><td>17:10 - 17:40</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-22"><td>17:10 - 17:40</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36100/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
@@ -453,7 +453,7 @@
 <p>Document: <a href="https://tida-datatracker.org/training/">FG-TIDA video tutorials (Datatracker training page)</a></p>
 <p>Document: <a href="https://www.itu.int/rec/T-REC-A.7">Recommendation ITU-T A.7</a></p></div></div>
 <p><strong>Lead / Presenter:</strong> ITU-T Secretariat; Debora Comparin, FG-TIDA Co-Chair</p>
-</details></td></tr><tr id="assignment-32"><td>17:40 - 18:00</td><td><span><span>XI</span><span>ROOM XI</span></span></td><td>
+</details></td></tr><tr id="assignment-32"><td>17:40 - 18:00</td><td><span><span>ROOM XI</span></span></td><td>
 <div>
 <a href="https://tida-datatracker.org/session/36110/materials/" title="Show meeting materials">Meeting materials</a> 
 <span title="Session notes / summary - not yet available"><i></i></span>
