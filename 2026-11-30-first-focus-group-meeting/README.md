@@ -2,9 +2,22 @@
 
 30 November - 1 December 2026, Paris, France.
 
-[Agenda](#agenda) | [Participants](#participants) | [Registered participants](#registered-participants)
+[Meeting outputs](#meeting-outputs) | [Agenda](#agenda) | [Participants](#participants) | [Registered participants](#registered-participants)
 
 [Agenda HTML](agenda.html) | [Participants HTML](participants.html) | [Registered participants HTML](registrations.html)
+
+## Meeting outputs
+
+The report and the executive summary are **drafts**, approved for publication as drafts by the FG-TIDA management on 8 December 2026. FG-TIDA reserves the right to modify them until its second meeting in January 2027. The Markdown files are the source text: reuse them, quote them or propose changes by pull request.
+
+| Document | Source | PDF | Datatracker |
+|---|---|---|---|
+| Draft report of the first meeting, v0.15 | [Markdown](FG-TIDA-Paris-1st-meeting-report-draft-v0.15.md) | [PDF](FG-TIDA-Paris-1st-meeting-report-draft-v0.15.pdf) | [Report](https://tida-datatracker.org/doc/fg-tida-paris-2026-meeting-report-draft/) |
+| Draft executive summary, v0.7 | [Markdown](FG-TIDA-Paris-1st-meeting-executive-summary-draft-v0.7.md) | [PDF](FG-TIDA-Paris-1st-meeting-executive-summary-draft-v0.7.pdf) | [Executive summary](https://tida-datatracker.org/doc/fg-tida-paris-2026-executive-summary-draft/) |
+| FG-TIDA-O-001 – LS/o on the outcome of the first meeting [to ITU-T SG17], for information | [Word](https://github.com/FG-TIDA/FG-TIDA-Secretariat/blob/main/LS/LS%20Outputs/FG-TIDA-O-001.docx) | | [FG-TIDA-O-001](https://tida-datatracker.org/doc/fg-tida-o-001/) |
+| FG-TIDA-O-002 – LS/o on the outcome of the first meeting [to partner organizations], for information | [Word](https://github.com/FG-TIDA/FG-TIDA-Secretariat/blob/main/LS/LS%20Outputs/FG-TIDA-O-002.docx) | | [FG-TIDA-O-002](https://tida-datatracker.org/doc/fg-tida-o-002/) |
+
+Both liaison statements were approved by the FG-TIDA management on 8 December 2026.
 
 ## Agenda
 
