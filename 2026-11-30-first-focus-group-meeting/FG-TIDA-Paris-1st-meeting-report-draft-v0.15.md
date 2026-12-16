@@ -677,7 +677,7 @@ Not held; the use case of Ms Pam Dixon (World Privacy Forum) [FG-TIDA-WG0-034] w
 
 ### 3.3.5 Use cases – Duncan Sparrell (agenda item 8.3)
 
-Not held; FG-TIDA-WG0-051, -052 and -055, carried over from Day 1, were not presented at this meeting.
+Not held; FG-TIDA-WG0-051, -052 and -055, carried over from Day 1, were not presented at this meeting due to time constraints and will be presented at a later WG0 meeting.
 
 ### 3.3.6 Close of the WG0 session
 
