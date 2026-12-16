@@ -133,7 +133,7 @@ Mr Banifatemi presented the calendar: contribution deadline of 16 January 2027 f
 - Mr N. Kishor Narang (Department of Telecommunications, India) asked whether agent identity would be aligned with human, machine and device identity frameworks, and missed a top-down mapping of domains. The Co-Chair replied that the Working Groups provide the top-down approach and that harmonization between machines, agents and humans is part of the work.
 - Ms Pam Dixon (World Privacy Forum) observed that the classical identity, AI system identity and telemetry communities use the same terms for different objects.
 - Mr Nicolas Seynat asked about synergy between trust and cybersecurity (energy, smart grids, smart cities).
-- Mr Duncan Sparrell (sFractal Consulting, United States) requested that speakers state name, organization and country, and asked how interim Working Group calls would be organized. The Co-Chair replied that each Working Group would decide its schedule.
+- Mr Duncan Sparrell (sFractal Consulting, USA) requested that speakers state name, organization and country, and asked how interim Working Group calls would be organized. The Co-Chair replied that each Working Group would decide its schedule.
 - Ms Henrietta Brobbey Ameyaw (United Nations Economic Commission for Africa) asked what role UNECA could play; the Co-Chair pointed to the proposed Working Group on cross-border interoperability.
 - Mr Vinod Kumar asked how results would reach standardization bodies. Mr Banifatemi replied that this is pre-standardization work under SG17, whose output goes to ITU and is presented to other bodies.
 - In the chat, Anupam Kumar Pandey (Independent) and Preetika Singh (India) asked how delegation and cross-jurisdiction interoperability could be standardized with protocols and AI governance out of scope, without duplicating existing identity frameworks. Not taken up orally.
@@ -156,7 +156,7 @@ Held as planned [session3-0.0]. Mr Banifatemi recalled that the Co-Chairs presen
 
 Mr Banifatemi presented the structure: plenary; three initial Working Groups; further Working Groups by plenary decision only; an incubation mechanism in which a Dispatch Committee proposes where contributions go. For this meeting the Committee was chaired by Mr Arnaud Taddei, Chair of SG17; a team of volunteers would be formed for Geneva.
 
-**Expressed views** – Mr Duncan Sparrell had no objection to the details but objected to "a blanket approval". Once it was clarified that the decision concerned the structure and not persons, he did not maintain the point.
+**Expressed views** – Mr Duncan Sparrell (sFractal Consulting, USA) had no objection to the details but objected to "a blanket approval". Once it was clarified that the decision concerned the structure and not persons, he did not maintain the point.
 
 **Decisions**
 
@@ -173,7 +173,7 @@ Mr Banifatemi recalled, for information, the Focus Group leadership decided by t
 
 **Expressed views**
 
-- Mr Duncan Sparrell asked that name, organization and country be recorded for each person.
+- Mr Duncan Sparrell (sFractal Consulting, USA) asked that name, organization and country be recorded for each person.
 - Mr Peter Kimaile (Ministry of Information, Communications and the Digital Economy, Kenya) asked that Working Groups include regulators and regional standards groups, not only industry. The Co-Chairs replied that the groups are open and that positions remain to be filled.
 - The SG17 Chair explained that ITU had made industry engagement a priority; Member States are welcome and necessary, in particular to validate the outcome.
 - In the chat, Mr Min Ren (China) asked whether charters could be revised in Geneva on the basis of later contributions. No objection was posted.
@@ -276,7 +276,7 @@ Mr Hecker presented the charter on screen [WG2 (IBEA) charter, version 0.4 of 3 
 
 **Expressed views**
 
-- Mr Duncan Sparrell asked how work outside ITU was taken into account (answer: a state of the art per candidate solution), and observed that the charter and the list of deliverables were two separate agreements, to both of which he agreed. The Co-Chair replied that the list of deliverables is not closed and that he limited the approval to the problem statement.
+- Mr Duncan Sparrell (sFractal Consulting, USA) asked how work outside ITU was taken into account (answer: a state of the art per candidate solution), and observed that the charter and the list of deliverables were two separate agreements, to both of which he agreed. The Co-Chair replied that the list of deliverables is not closed and that he limited the approval to the problem statement.
 - Ms Pam Dixon asked that the OpenTelemetry semantic conventions and runtime be considered; the Co-Chair welcomed contributions, runtime being central to the second path. In the chat, Mr Sounil Yu agreed that the runtime dimension is arguably the most important.
 - Mr Kishor Narang suggested separating a permanent identity from context-dependent privileges.
 - Mr Giuseppe De Marco (Dipartimento per la Trasformazione Digitale, Italy) asked about service design and the user's perspective; he was referred to the proposed WG5.
@@ -423,7 +423,7 @@ Held in two parts around the afternoon coffee break, later than planned, led by 
 **Expressed views**
 
 - Mr Kishor Narang considered a standardized use case template essential; one exists.
-- Mr Duncan Sparrell (sFractal Consulting) recalled that under Recommendation ITU-T A.7 chairs propose and do not "settle" collisions between terms; Ms Bechtold offered to rephrase. He also asked that the exact approved version be fixed by a release or commit tag; Ms Comparin confirmed that the GitHub version was the one approved.
+- Mr Duncan Sparrell (sFractal Consulting, USA) recalled that under Recommendation ITU-T A.7 chairs propose and do not "settle" collisions between terms; Ms Bechtold offered to rephrase. He also asked that the exact approved version be fixed by a release or commit tag; Ms Comparin confirmed that the GitHub version was the one approved.
 - Mr Paolo Campegiani (Ministry of Enterprise and Made in Italy, Italy) considered that a terminology alone could take a year, a taxonomy and ontology longer. The Co-Chairs aim for much less, with successive versions.
 - Ms Pam Dixon (World Privacy Forum) considered that terms would not be unified and proposed contextual definitions tied to a jurisdiction or source, with a mapping.
 - Mr Banifatemi stated that a Working Group may define its own terms but must coordinate with WG0, which has no final authority.
@@ -449,7 +449,7 @@ Held in two parts around the afternoon coffee break, later than planned, led by 
 
 ### 2.8.2 Terminology – Duncan Sparrell (agenda item 7.2)
 
-Mr Duncan Sparrell presented FG-TIDA-WG0-054 (working method drawn from FG-EAI) and FG-TIDA-WG0-045 to 048 (candidate definitions of artificial intelligence, embodied artificial intelligence, trust, and human). He proposed a terminology Technical Report collecting all candidate definitions with sources and a glossary Technical Specification holding the terms used; Working Groups need not share one definition if each document names its choice.
+Mr Duncan Sparrell (sFractal Consulting, USA) presented FG-TIDA-WG0-054 (working method drawn from FG-EAI) and FG-TIDA-WG0-045 to 048 (candidate definitions of artificial intelligence, embodied artificial intelligence, trust, and human). He proposed a terminology Technical Report collecting all candidate definitions with sources and a glossary Technical Specification holding the terms used; Working Groups need not share one definition if each document names its choice.
 
 **Expressed views** – Ms Comparin asked that terminology from open source projects (A2A, MCP) be included; Mr Sparrell agreed, with exact version and date. In the chat, Ms Jewel Darlington (Solutions By Jewel), Teslim Bukoye (University of Bath) and Ilona Prokopchuk announced candidate terms (authority and delegation; behavioural trust; "intent").
 
@@ -856,7 +856,7 @@ The SG17 Chair presented "Adoption is the feedback loop", for information: with 
 
 **Expressed views**
 
-- Mr Duncan Sparrell supported the proposal, noted that it requires reaching industry and board associations to which the group does not usually send liaison statements, and asked for a list of such bodies. The proponent confirmed that the organisations contacted are expected to join the Focus Group under its normal rules.
+- Mr Duncan Sparrell (sFractal Consulting, USA) supported the proposal, noted that it requires reaching industry and board associations to which the group does not usually send liaison statements, and asked for a list of such bodies. The proponent confirmed that the organisations contacted are expected to join the Focus Group under its normal rules.
 - One participant (RBX Labs, Canada, remote) offered his help.
 - In the chat, Ms Jewel Darlington (Solutions By Jewel) asked to be considered as co-chair; participants (Halifax OU; United Mission to Nepal) offered to take part in a legal review of governance claims, and Halifax OU asked for a liaison with the IETF OAuth and WIMSE working groups on delegation.
 
@@ -904,7 +904,7 @@ The SG17 Chair presented "Child online protection: what PP-26 changed, and why W
 
 **Expressed views**
 
-*On the charter.* Mr Duncan Sparrell supported the group but asked that the charter be shown first. The draft (V0.1) was displayed; it contains one deliverable, described as a starting point, and names Mr Scalone as chair and editor, which was not discussed. One participant considered that several deliverables were needed; Mr Banifatemi asked that the charter clarify the identity aspect of the delegation.
+*On the charter.* Mr Duncan Sparrell (sFractal Consulting, USA) supported the group but asked that the charter be shown first. The draft (V0.1) was displayed; it contains one deliverable, described as a starting point, and names Mr Scalone as chair and editor, which was not discussed. One participant considered that several deliverables were needed; Mr Banifatemi asked that the charter clarify the identity aspect of the delegation.
 
 *On the scope of the group.*
 
@@ -935,7 +935,7 @@ The SG17 Chair presented "Child online protection: what PP-26 changed, and why W
 
 ## 3.10 Announcement on the remaining sessions and interim meetings
 
-Ms Comparin announced that, for lack of time, the "way forward" and working methods sessions would not take place. Mr Duncan Sparrell asked that the meeting at least agree that Working Groups may meet before January and, at the request of the session chair, put the question: "Are there any objections that all the working group chairs be allowed to schedule meetings between now and the next focus group meeting, to advance the work on their work products? … Hearing none, so moved."
+Ms Comparin announced that, for lack of time, the "way forward" and working methods sessions would not take place. Mr Duncan Sparrell (sFractal Consulting, USA) asked that the meeting at least agree that Working Groups may meet before January and, at the request of the session chair, put the question: "Are there any objections that all the working group chairs be allowed to schedule meetings between now and the next focus group meeting, to advance the work on their work products? … Hearing none, so moved."
 
 **Decisions**
 

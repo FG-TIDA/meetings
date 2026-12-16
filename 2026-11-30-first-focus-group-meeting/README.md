@@ -764,7 +764,7 @@ Both liaison statements were approved by the FG-TIDA management on 8 December 20
 <tr><td>SINGH</td><td>Shatrughna</td><td>Ministry of Communications, Department of Telecommunications</td><td>India (Republic of)</td><td>Online</td></tr>
 <tr><td>SMAGURAUSKAITE</td><td>Agne</td><td>UAB Deverium</td><td>Lithuania (Republic of)</td><td>Online</td></tr>
 <tr><td>SOKOLOV</td><td>Anton</td><td>Tyche Institute MTÜ</td><td>Estonia (Republic of)</td><td>Online</td></tr>
-<tr><td>SPARRELL</td><td>Duncan</td><td>Cyberspace and Digital Policy (CDP)</td><td>United States of America</td><td>Onsite</td></tr>
+<tr><td>SPARRELL</td><td>Duncan</td><td>sFractal Consulting</td><td>United States of America</td><td>Onsite</td></tr>
 <tr><td>ST-PIERRE</td><td>Richard</td><td>Polynem</td><td>Canada</td><td>Online</td></tr>
 <tr><td>SUBRAMANIAN</td><td>Venkatesh</td><td>Cognizant Technology Solutions</td><td>United Kingdom of Great Britain and Northern Ireland</td><td>Onsite</td></tr>
 <tr><td>TADDEI</td><td>Arnaud</td><td>Department for Science, Innovation and Technology</td><td>United Kingdom of Great Britain and Northern Ireland</td><td>Onsite</td></tr>
